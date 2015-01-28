@@ -1,6 +1,6 @@
 # 暗黒定数式 The Dark constexpr
 
-
-→ [寄稿者向け情報](Contributor)  
-→ [頒価・売上について](Price)  
+暗黒定数式 Vol.1
+→ [寄稿者向け情報](Vol.1/Contributor)  
+→ [頒価・売上について](Vol.1/Price)  
 
